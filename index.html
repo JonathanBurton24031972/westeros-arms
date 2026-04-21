@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Westeros Arms &amp; Defence Ltd — Product Catalogue</title>
+  <style>
+    :root { --gold: #c8a951; --steel: #2c2c34; --dark: #1a1a24; --light: #e8e6e0; --red: #8b1a1a; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--dark); color: var(--light); line-height: 1.6; }
+    header { background: linear-gradient(135deg, var(--steel) 0%, var(--dark) 100%); border-bottom: 3px solid var(--gold); padding: 2rem; text-align: center; }
+    header h1 { color: var(--gold); font-size: 2.2rem; letter-spacing: 2px; text-transform: uppercase; }
+    header p { color: #aaa; margin-top: 0.5rem; font-style: italic; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('') center/cover; padding: 3rem 2rem; text-align: center; border-bottom: 1px solid #333; }
+    .hero h2 { color: var(--gold); font-size: 1.5rem; margin-bottom: 1rem; }
+    .hero p { max-width: 700px; margin: 0 auto; color: #ccc; }
+    nav { background: var(--steel); padding: 1rem 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; border-bottom: 1px solid #444; }
+    nav a { color: var(--gold); text-decoration: none; padding: 0.4rem 1rem; border: 1px solid var(--gold); border-radius: 4px; font-size: 0.85rem; transition: all 0.2s; }
+    nav a:hover { background: var(--gold); color: var(--dark); }
+    .categories { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+    .category { margin-bottom: 3rem; }
+    .category h2 { color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 0.5rem; margin-bottom: 1.5rem; font-size: 1.4rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+    .product-card { background: var(--steel); border: 1px solid #444; border-radius: 8px; padding: 1.5rem; transition: border-color 0.2s; }
+    .product-card:hover { border-color: var(--gold); }
+    .product-card h3 { color: var(--gold); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .product-card .sku { color: #888; font-size: 0.8rem; margin-bottom: 0.75rem; }
+    .product-card .price { color: #4caf50; font-size: 1.3rem; font-weight: bold; margin-bottom: 0.75rem; }
+    .product-card .unit { color: #999; font-size: 0.85rem; }
+    .product-card p { color: #ccc; font-size: 0.9rem; margin-bottom: 0.75rem; }
+    .product-card a { display: inline-block; margin-top: 0.5rem; color: var(--gold); text-decoration: none; border: 1px solid var(--gold); padding: 0.3rem 1rem; border-radius: 4px; font-size: 0.85rem; }
+    .product-card a:hover { background: var(--gold); color: var(--dark); }
+    footer { background: var(--steel); border-top: 3px solid var(--gold); padding: 2rem; text-align: center; color: #888; margin-top: 3rem; }
+    footer a { color: var(--gold); text-decoration: none; }
+    .contact-bar { background: var(--red); padding: 1rem 2rem; text-align: center; color: white; }
+    .contact-bar a { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⚔️ Westeros Arms &amp; Defence Ltd</h1>
+  <p>Forging the Future of the Seven Kingdoms — Since the Age of Heroes</p>
+</header>
+
+<nav>
+  <a href="#valyrian-steel">Valyrian Steel</a>
+  <a href="#dragonglass">Dragonglass</a>
+  <a href="#provisions">Provisions</a>
+  <a href="#military">Military Services</a>
+  <a href="#armour">Armour &amp; Shields</a>
+  <a href="#exotic">Exotic Goods</a>
+  <a href="#fortifications">Fortifications</a>
+  <a href="#ships">Ships &amp; Naval</a>
+</nav>
+
+<div class="hero">
+  <h2>The Premier Arms Supplier Across Westeros &amp; Essos</h2>
+  <p>From Valyrian Steel blades to Dragonglass arsenals, from elite mercenary contracts to siege-grade fortifications — we equip Great Houses, military orders, and trading companies with the finest weapons and services the known world has to offer.</p>
+</div>
+
+<div class="categories">
+
+  <div class="category" id="valyrian-steel">
+    <h2>Valyrian Steel Weapons</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">The rarest and most legendary blades in existence. Lighter than castle-forged steel, sharper than any razor, and virtually indestructible. Each weapon carries centuries of history and is effective against White Walkers.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Longclaw — Valyrian Steel Bastard Sword</h3>
+        <div class="sku">SKU: VS-001</div>
+        <div class="price">£150,000</div>
+        <div class="unit">Per weapon</div>
+        <p>Hand-and-a-half bastard sword with white wolf-head pommel. Originally wielded by House Mormont for five centuries, Longclaw is the quintessential commander's blade — versatile enough for one or two-handed combat.</p>
+        <a href="products/vs-001-longclaw.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Ice — Valyrian Steel Greatsword</h3>
+        <div class="sku">SKU: VS-002</div>
+        <div class="price">£250,000</div>
+        <div class="unit">Per weapon</div>
+        <p>The ancestral greatsword of House Stark. A massive two-handed blade as wide as a man's hand and taller than a boy. Serves both ceremonial and combat purposes. The ultimate symbol of Northern authority.</p>
+        <a href="products/vs-002-ice.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Widow's Wail — Valyrian Steel Longsword</h3>
+        <div class="sku">SKU: VS-003</div>
+        <div class="price">£180,000</div>
+        <div class="unit">Per weapon</div>
+        <p>An elegant longsword reforged from Ice. Features distinctive dark ripples in the steel and a crimson-and-gold crossguard. Balanced for speed and precision — ideal for skilled swordsmen.</p>
+        <a href="products/vs-003-widows-wail.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Valyrian Steel Catspaw Dagger</h3>
+        <div class="sku">SKU: VS-004</div>
+        <div class="price">£95,000</div>
+        <div class="unit">Per weapon</div>
+        <p>A compact Valyrian steel dagger with a distinctive dragonbone hilt. Perfect for personal defence, concealed carry, and close-quarters combat. One of the oldest Valyrian steel weapons in existence.</p>
+        <a href="products/vs-004-catspaw.html">View Details →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="dragonglass">
+    <h2>Dragonglass Arsenal</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Obsidian weapons sourced from the mines of Dragonstone. The only proven material (alongside Valyrian Steel) effective against White Walkers and wights. We hold the sole commercial mining licence.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Dragonglass Daggers (Bulk)</h3>
+        <div class="sku">SKU: DG-001</div>
+        <div class="price">£500 / kg</div>
+        <div class="unit">Approx. 50 daggers per 10 kg crate</div>
+        <p>Mass-produced combat daggers forged from Dragonstone obsidian. Each blade is honed to a razor edge. Ideal for equipping entire garrison units against supernatural threats.</p>
+        <a href="products/dg-001-daggers.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Dragonglass Arrowheads</h3>
+        <div class="sku">SKU: DG-002</div>
+        <div class="price">£750 / kg</div>
+        <div class="unit">Approx. 200 arrowheads per kg</div>
+        <p>Precision-crafted obsidian tips for longbows and scorpion launchers. Provides ranged anti-White Walker capability. Essential for wall defence and naval operations.</p>
+        <a href="products/dg-002-arrowheads.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Raw Dragonglass Ore</h3>
+        <div class="sku">SKU: DG-003</div>
+        <div class="price">£200 / kg</div>
+        <div class="unit">Unworked obsidian blocks</div>
+        <p>Unworked obsidian ore direct from Dragonstone mines. For clients with their own forging capabilities who want to create custom weapons, fortification tips, or decorative elements.</p>
+        <a href="products/dg-003-ore.html">View Details →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="provisions">
+    <h2>Provisions &amp; Supplies</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Premium wines, tactical supplies, and siege materials for military campaigns, diplomatic events, and royal celebrations.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Arbor Gold Wine</h3>
+        <div class="sku">SKU: PR-001</div>
+        <div class="price">£2,000 / barrel</div>
+        <p>The finest white wine in Westeros, sourced directly from the Arbor vineyards of The Reach. A favourite at every royal court and High Table. Perfect for diplomatic functions and officer provisions.</p>
+        <a href="products/pr-001-arbor-gold.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Dornish Red Wine</h3>
+        <div class="sku">SKU: PR-002</div>
+        <div class="price">£1,500 / barrel</div>
+        <p>Bold and full-bodied red wine from the Sunspear vineyards of Dorne. Known for its rich flavour and warming qualities. Excellent for troop morale and feast provisioning.</p>
+        <a href="products/pr-002-dornish-red.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Wildfire — Alchemist's Fire</h3>
+        <div class="sku">SKU: PR-003</div>
+        <div class="price">£10,000 / barrel</div>
+        <p>Volatile alchemical substance that burns green and cannot be extinguished by water. Devastating in siege warfare. <strong>Restricted: Crown authorisation required for purchase.</strong></p>
+        <a href="products/pr-003-wildfire.html">View Details →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="military">
+    <h2>Military Services</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Elite contracted forces and specialised operational services. From the largest professional army in the world to the most discreet intelligence operatives.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Golden Company — Sellsword Regiment</h3>
+        <div class="sku">SKU: SV-001</div>
+        <div class="price">£50,000 / day</div>
+        <p>20,000 professional soldiers including infantry, cavalry, archers, and war elephants. Full siege equipment included. The Golden Company has never broken a contract in 300 years of service.</p>
+        <a href="products/sv-001-golden-company.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Unsullied Training Programme</h3>
+        <div class="sku">SKU: SV-002</div>
+        <div class="price">£15,000 / day</div>
+        <p>Elite infantry training methodology that transforms raw recruits into the most disciplined fighting force in the known world. 90-day programme with measurable combat effectiveness improvements.</p>
+        <a href="products/sv-002-unsullied-training.html">View Details →</a>
+      </div>
+      <div class="product-card">
+        <h3>Faceless Men — Consulting Services</h3>
+        <div class="sku">SKU: SV-003</div>
+        <div class="price">£100,000 / day</div>
+        <p>Discreet intelligence gathering, counter-espionage, and high-value target operations. The Faceless Men of Braavos offer unmatched precision and absolute confidentiality. All men must serve.</p>
+        <a href="products/sv-003-faceless-men.html">View Details →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="armour">
+    <h2>Armour &amp; Shields</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Protective equipment from full plate armour to infantry shields. Crafted by the finest smiths across Westeros.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Lannister Plate Armour</h3>
+        <div class="sku">SKU: AS-001</div>
+        <div class="price">£5,000</div>
+        <p>Full plate armour in the distinctive Lannister crimson and gold. Crafted by master smiths at Casterly Rock. Provides superior protection while maintaining mobility.</p>
+      </div>
+      <div class="product-card">
+        <h3>Kingsguard White Cloak Armour</h3>
+        <div class="sku">SKU: AS-002</div>
+        <div class="price">£8,000</div>
+        <p>The iconic white-enamelled plate armour worn by the King's personal guard. Includes the famed white cloak. The ultimate symbol of martial honour and royal service.</p>
+      </div>
+      <div class="product-card">
+        <h3>Northern Shield — Oak &amp; Iron</h3>
+        <div class="sku">SKU: AS-003</div>
+        <div class="price">£200</div>
+        <p>Sturdy round shield of ironwood and banded iron. Designed for the harsh Northern climate. Lightweight yet durable — standard issue for Northern infantry.</p>
+      </div>
+      <div class="product-card">
+        <h3>Unsullied Helm &amp; Shield Set</h3>
+        <div class="sku">SKU: AS-004</div>
+        <div class="price">£350</div>
+        <p>Distinctive spiked bronze helm and round shield as worn by the Unsullied. Designed for phalanx formations. Includes spear bracket mounting.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="exotic">
+    <h2>Exotic Goods</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Rare and extraordinary items from across the known world. Collectibles, alchemical substances, and strategic assets.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Dragon Egg (Petrified)</h3>
+        <div class="sku">SKU: EX-001</div>
+        <div class="price">£500,000</div>
+        <p>Extremely rare petrified dragon egg. Beautiful iridescent scales in shades of green, gold, or crimson. A priceless collector's item and potential strategic asset. Provenance verified.</p>
+      </div>
+      <div class="product-card">
+        <h3>Shade of the Evening</h3>
+        <div class="sku">SKU: EX-002</div>
+        <div class="price">£10,000</div>
+        <p>Mystical blue elixir from the warlocks of Qarth. Said to grant prophetic visions. Supplied in sealed obsidian vials. Handle with extreme caution.</p>
+      </div>
+      <div class="product-card">
+        <h3>Myrish Far-Eye (Telescope)</h3>
+        <div class="sku">SKU: EX-003</div>
+        <div class="price">£3,000</div>
+        <p>Precision-crafted brass telescope from the Free City of Myr. Essential for naval navigation, castle watch, and battlefield reconnaissance. Extends to 10x magnification.</p>
+      </div>
+      <div class="product-card">
+        <h3>Basilisk Venom</h3>
+        <div class="sku">SKU: EX-004</div>
+        <div class="price">£25,000</div>
+        <p>Rare toxin extracted from basilisk blood. Used in alchemy and specialised applications. Supplied in reinforced glass vials with safety documentation. Restricted item.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="fortifications">
+    <h2>Fortifications &amp; Siege Equipment</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Defensive structures and siege weapons for castle defence and offensive campaigns.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Scorpion Bolt Launcher</h3>
+        <div class="sku">SKU: FS-001</div>
+        <div class="price">£15,000</div>
+        <p>Anti-personnel and anti-dragon bolt launcher. Capable of firing dragonglass-tipped bolts up to 500 metres. Wall-mountable or field-deployable. Includes 50 standard steel bolts.</p>
+      </div>
+      <div class="product-card">
+        <h3>Castle Wall Section (50m)</h3>
+        <div class="sku">SKU: FS-002</div>
+        <div class="price">£50,000</div>
+        <p>Pre-fabricated stone wall section for rapid fortification. 50 metres long, 8 metres high. Includes battlements and arrow loops. Professional installation available.</p>
+      </div>
+      <div class="product-card">
+        <h3>Trebuchet (Siege Engine)</h3>
+        <div class="sku">SKU: FS-003</div>
+        <div class="price">£25,000</div>
+        <p>Counterweight trebuchet capable of hurling 100kg projectiles up to 300 metres. Fully assembled and tested. Includes crew training. Devastating against fortifications.</p>
+      </div>
+      <div class="product-card">
+        <h3>Wildfire Cache (500 Jars)</h3>
+        <div class="sku">SKU: FS-004</div>
+        <div class="price">£100,000</div>
+        <p>Strategic stockpile of 500 clay jars of wildfire for fortress defence. Stored in climate-controlled vaults. Includes deployment training and safety protocols. Crown authorisation required.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="category" id="ships">
+    <h2>Ships &amp; Naval</h2>
+    <p style="color:#ccc; margin-bottom:1.5rem;">Warships and trading vessels for naval supremacy and commercial operations.</p>
+    <div class="products">
+      <div class="product-card">
+        <h3>Iron Fleet War Galley</h3>
+        <div class="sku">SKU: SN-001</div>
+        <div class="price">£80,000</div>
+        <p>Heavy warship built in the Iron Islands tradition. Iron-reinforced hull, ram prow, and 100 oars. Carries 200 warriors. Designed for coastal raiding and naval combat.</p>
+      </div>
+      <div class="product-card">
+        <h3>Trading Cog</h3>
+        <div class="sku">SKU: SN-002</div>
+        <div class="price">£30,000</div>
+        <p>Versatile merchant vessel with deep hull for maximum cargo capacity. Single mast, square-rigged. Ideal for cross-continental trade routes between Westeros and Essos.</p>
+      </div>
+      <div class="product-card">
+        <h3>Redwyne Fleet Flagship</h3>
+        <div class="sku">SKU: SN-003</div>
+        <div class="price">£200,000</div>
+        <p>The finest warship in the Westerosi fleet. Triple-decked with both oars and sails. Carries 500 marines, multiple scorpion launchers, and luxury quarters for admiralty.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="contact-bar">
+  📧 <a href="mailto:sales@westerosarms.com">sales@westerosarms.com</a> &nbsp;|&nbsp;
+  Sales Team: Jon Burton (Manager), Oscar, Phil, Ben, Matt, Nicole &nbsp;|&nbsp;
+  Regions: All Seven Kingdoms &amp; Essos
+</div>
+
+<footer>
+  <p>&copy; 2026 Westeros Arms &amp; Defence Ltd. All rights reserved.</p>
+  <p style="margin-top:0.5rem; font-size:0.8rem;">This is a fictitious company created for Microsoft Dynamics 365 demonstration purposes.</p>
+</footer>
+
+</body>
+</html>
